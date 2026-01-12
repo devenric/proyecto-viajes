@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'googleSans';
+  src: url("./assets/GoogleSans-Bold.ttf") format("ttf");
+    }
+header{
+    background-color: rgba(248, 238, 238, 0.671);
+}
+h1{
+    font-family: google Sans;
+    font-weight: bold;
+}
+ul{
+    display: flex;
+}
+ul li {
+    list-style-type: none;
+}
+ul:first-child{
+    justify-content: start;
+}
+ul:nth-child(2){
+    justify-content: center;
+}
+img{width: 200px;}
+iframe{
+    width:200px;
+    height: 200px;}
+footer{background-color: lightgray;}
+footer section {
+    float: left;
+    width: 30%;
+}
